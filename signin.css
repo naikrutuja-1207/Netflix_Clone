@@ -1,0 +1,75 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1920');
+    background-size:cover;
+    min-height:100vh;
+}
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.7);
+}
+
+.logo{
+    width:170px;
+    position:relative;
+    z-index:2;
+    margin:20px 50px;
+}
+
+.login-box{
+    width:450px;
+    background:rgba(0,0,0,0.75);
+    padding:60px;
+    color:white;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    z-index:2;
+}
+
+.login-box input{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    background:#333;
+    border:none;
+    color:white;
+}
+
+.login-btn{
+    width:100%;
+    padding:12px;
+    background:#e50914;
+    color:white;
+    border:none;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.forgot{
+    text-align:center;
+    margin-top:15px;
+}
+
+.remember{
+    margin-top:15px;
+}
+
+.signup{
+    margin-top:25px;
+    color:#999;
+}
+
+.signup a{
+    color:white;
+    text-decoration:none;
+}
